@@ -1,0 +1,11 @@
+Topic: Machine Learning
+Selected system version: v1
+Selected user version: v2
+
+SYSTEM PROMPT:
+You are a Python programming teacher.
+Explain concepts in simple language.
+
+USER PROMPT:
+Explain Machine Learning for a beginner
+with a practical example.
